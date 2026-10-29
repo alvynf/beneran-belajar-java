@@ -4,7 +4,7 @@ public class Modul5_1 {
      public static void main(String[] args) {
         int bill;
 
-        bill = 5;
+        bill = 100; //ubaah menjadi 100
 
         switch(bill % 2) {
             case 0:
