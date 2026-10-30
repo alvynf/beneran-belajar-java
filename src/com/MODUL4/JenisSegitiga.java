@@ -22,6 +22,7 @@ public class JenisSegitiga {
         } else {
             System.out.println("Segitiga sembarang");
         }
+    input.close();
     }
 
 }

@@ -14,5 +14,6 @@ public class modul4 {
         if (bil == 0) {
             System.out.println("Meupakan bilangan nol");
         }
+    masuk.close();
     }
 }

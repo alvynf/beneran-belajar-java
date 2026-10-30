@@ -20,5 +20,7 @@ public class ABCD {
         A=B+C*D;
 
         System.out.println("Nilai A = "+A);
+
+        masuk.close();
     }
 }

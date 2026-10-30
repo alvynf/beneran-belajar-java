@@ -6,19 +6,20 @@ public class Modul5_3 {
         int kode_bulan;
         System.out.print("Masukkan kode bulan = ");
         kode_bulan = masuk.nextInt();
-        switch (kode_bulan) {
-            case 1 :case 3 :case 5 :case 7 :case 8 :case 10 :case 12 :
-                System.out.println("Jumlah hari = 31 hari");
-                break; // buat praktik 4 ini breaknya dihapus
-            case 4 :case 6 :case 9 :case 11 :
-                System.out.println("Jumlah hari = 30 hari");
-                break;
-            case 2 :
-                System.out.println("Jumlah hari = 28 atau 29 hari");
-                break;
-            default:
-                System.out.println("Salah masukan bulan");
-                break;
-        }
+            switch (kode_bulan) {
+                case 1 :case 3 :case 5 :case 7 :case 8 :case 10 :case 12 :
+                    System.out.println("Jumlah hari = 31 hari");
+                    break; // buat praktik 4 ini breaknya dihapus
+                case 4 :case 6 :case 9 :case 11 :
+                    System.out.println("Jumlah hari = 30 hari");
+                    break;
+                case 2 :
+                    System.out.println("Jumlah hari = 28 atau 29 hari");
+                    break;
+                default:
+                    System.out.println("Salah masukan bulan");
+                    break;
+            }
+        masuk.close();
     }
 }

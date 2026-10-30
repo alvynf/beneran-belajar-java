@@ -2,8 +2,6 @@ package com.TUGAS;
 
 import java.util.Scanner;
 
-import java.lang.Math;
-
 public class operasi_hitung {
     
     public static void main(String[] args) {
@@ -31,5 +29,7 @@ public class operasi_hitung {
         System.out.println("Hasil kurang = " + kurang);
         System.out.println("Hasil kali = " + kali);
         System.out.println("Hasil bagi = " + bagi);
+
+        input.close();
     }
 }

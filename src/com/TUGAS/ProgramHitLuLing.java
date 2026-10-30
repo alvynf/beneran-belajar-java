@@ -1,7 +1,6 @@
 package com.TUGAS;
 
 import java.util.Scanner;
-import java.lang.Math;
 
 public class ProgramHitLuLing {
     
@@ -26,5 +25,7 @@ public class ProgramHitLuLing {
 
         System.out.println("------------------------------");
         System.out.println("Luas lingkaran = " + luas);
+
+        input.close();
     }
 }

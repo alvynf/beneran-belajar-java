@@ -1,10 +1,8 @@
 package com.TUGAS;
 
 import java.util.Scanner;
-import java.lang.Math;
 
 public class HitungGaji {
-    
     
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
@@ -25,5 +23,7 @@ public class HitungGaji {
         System.out.println("Tunjangan lain-lain = " + (long) tunjanganLain);
         System.out.println("==========Total gaji==========");
         System.out.println("Total Gaji anda = " + (long) total);
+
+        input.close();
     }
 }

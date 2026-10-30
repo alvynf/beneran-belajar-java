@@ -18,6 +18,8 @@ public class Mod4_2 {
 
         System.out.println("Hasil konversi : "+cm);
         System.out.println("Hasil konversi : "+inci);
+
+        masuk.close();
     }
     
 }

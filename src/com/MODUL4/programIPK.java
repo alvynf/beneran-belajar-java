@@ -25,6 +25,7 @@ public class programIPK {
         } else {
             System.out.println("IPK tidak valid.");
         }
+    input.close();
     }
 
 }

@@ -19,7 +19,7 @@ public class modul4_1 {
         } else {
             System.out.println("Merupakan bilangan ganjil");
         }
-
+    masuks.close();
     }
 
 }

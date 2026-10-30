@@ -36,5 +36,6 @@ public class Programtamkal {
         } else {
             System.out.println("Salah masukan pilihan.");
         }
+    scanner.close();
     } 
 }

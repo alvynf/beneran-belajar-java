@@ -19,5 +19,6 @@ public class Modul5_2 {
                     System.out.println("Kode tidak ditemukan");
                     break;
             }
+        input.close();
      }
 }

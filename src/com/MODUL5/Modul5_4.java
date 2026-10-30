@@ -6,18 +6,19 @@ public class Modul5_4 {
         int nilai;
         System.out.print("Masukkan angka bulat (0 - 100)= ");
         nilai = masuk.nextInt();
-        if (nilai >=60) {
-            if (nilai >= 80)
-                System.out.println("Nilaimu bagus sekali");
-            else
-                System.out.println("Nilaimu bagus");
-        }
-        else {
-            //ini prarktik no 6
-            if  (nilai >= 30)
-                System.out.println("Nilaimu kurang");
-            else
-                System.out.println("Nilaimu jelek");
-        }            
+            if (nilai >=60) {
+                if (nilai >= 80)
+                    System.out.println("Nilaimu bagus sekali");
+                else
+                    System.out.println("Nilaimu bagus");
+            }
+            else {
+                //ini prarktik no 6
+                if  (nilai >= 30)
+                    System.out.println("Nilaimu kurang");
+                else
+                    System.out.println("Nilaimu jelek");
+            }  
+        masuk.close();     
     }
 }
