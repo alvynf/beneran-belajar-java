@@ -4,7 +4,7 @@ public class Modul5_5 {
     public static void main(String[] args) {
         Scanner masuk = new Scanner(System.in);
         Scanner muasok = new Scanner(System.in);
-        String pill, jelnis;
+        String pill, jenis;
         System.out.print("Hitung persegi atau linngkaran");
         System.out.println("================================");
         System.out.print("Masukkan pilihan (persegi/lingkaran) = ");
@@ -15,12 +15,42 @@ public class Modul5_5 {
                 System.out.print("masukkan sisi : ");
                 sisi = masuk.nextInt();
                 System.out.print("luas/keliling : ");
-                jelnis = muasok.nextLine();
-                switch(jenis) {
-                    
+                jenis = muasok.nextLine();
+        switch(jenis) {
+            case "luas":
+                int luas=sisi*sisi;
+                System.out.println("Luas persegi : "+luas);
+                break;
+                case "keliling":
+                int kel=4*sisi;
+                System.out.println("Keliling persegi : "+kel);
+                break;
+                default :
+                System.out.println("Salah masukkan jenis");
                 }
+                break;
+            case "lingkaran":
+                double jari;
+                System.out.print("masukkan jari-jari : ");
+                jari=masuk.nextDouble();
+                System.out.print("luas/keliling : ");
+                jenis=muasok.next();
+            switch(jenis) {
+            case "luas":
+                double luas=3.14*jari*jari;
+                System.out.println("Luas lingkaran : "+luas);
+                break;
+                case "keliling":
+                double kell=2*3.14*jari;
+                System.out.println("Luas lingkaran : "+kell);
+                break;
+                default :
+                System.out.println("Salah masukkan jenis");
+            }
+            break;
+            default :
+            System.out.println("Salah masukkan pilihan");
+
         }
-
-
     }
 }
