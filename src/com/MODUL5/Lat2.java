@@ -60,5 +60,6 @@ public class Lat2 {
         else {
             System.out.println("Salah woi!, masukan 1 atau 2.");
         }
+    masuk.close();
     } 
 }
