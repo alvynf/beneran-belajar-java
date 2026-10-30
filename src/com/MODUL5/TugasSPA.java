@@ -11,7 +11,7 @@ public class TugasSPA {
         System.out.println("S1 = TI, SI");
         System.out.print("Pilih jurusan = ");
         jurusan = masuk.next();
-        System.out.println("========.SPA.========");
+        System.out.println("=========.SPA.=========");
         switch (jurusan) {
             case "TK" :
                 System.out.println("Jurusan anda = Teknik Komputer (D3)");

@@ -1,8 +1,7 @@
 package com.MODUL5;
 
 import java.util.Scanner;
-//tk,ka,mi
-//ti, si
+
 public class Modul5_2 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
