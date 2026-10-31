@@ -4,8 +4,6 @@ public class Modul5_3_IF {
     public static void main(String[] args) {
         Scanner masuk = new Scanner(System.in);
         int kode_bulan;
-
-        
         System.out.print("Masukan kode bulan = ");
         kode_bulan = masuk.nextInt();
             if (kode_bulan == 1 || kode_bulan == 3 || kode_bulan == 5 || kode_bulan == 7 || kode_bulan == 8 || kode_bulan == 10 || kode_bulan == 12) {

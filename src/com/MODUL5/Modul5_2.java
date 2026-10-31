@@ -15,6 +15,15 @@ public class Modul5_2 {
                 case "TK" :
                     System.out.println("Teknik Komputer");
                     break;
+                case "MI" :
+                    System.out.println("Manajemen Informatika");
+                    break;
+                case "SI" :
+                    System.out.println("Sistem Informasi");
+                    break;
+                case "KA" :
+                    System.out.println("Komputerisasi Akutansi");
+                    break;
                 default:
                     System.out.println("Kode tidak ditemukan");
                     break;
