@@ -13,11 +13,7 @@ public class Modul5_4 {
                     System.out.println("Nilaimu bagus");
             }
             else {
-                //ini prarktik no 6
-                if  (nilai >= 30)
                     System.out.println("Nilaimu kurang");
-                else
-                    System.out.println("Nilaimu jelek");
             }  
         masuk.close();     
     }
