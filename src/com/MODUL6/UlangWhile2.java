@@ -8,7 +8,7 @@ public class UlangWhile2 {
         String jawab;
         while (running) {
             System.out.println("UTDI");
-            System.out.println("Tampilkan tulisan lagi? [y/n]> ");
+            System.out.print("Tampilkan tulisan lagi? [y/n]> ");
             jawab = masuk.nextLine();
             if (jawab.equalsIgnoreCase("n")) {
                 running = false;
