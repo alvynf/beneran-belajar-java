@@ -10,7 +10,7 @@ public class UlangWhile2 {
             System.out.println("UTDI");
             System.out.print("Tampilkan tulisan lagi? [y/n]> ");
             jawab = masuk.nextLine();
-            if (jawab.equalsIgnoreCase("n")) {
+            if (jawab.equals("n")) {
                 running = false;
             } 
         counter++;

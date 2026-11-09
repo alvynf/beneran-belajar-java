@@ -6,7 +6,7 @@ public class UlangDo1 {
         int bil;
         bil = 1;
         do {
-            System.out.println(bil);
+            System.out.println();
             bil += 2;
         } 
         while (bil <= 10);
