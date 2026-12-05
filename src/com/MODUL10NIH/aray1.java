@@ -1,7 +1,7 @@
 package com.MODUL10NIH;
 public class aray1 {
     public static void main(String[] args) {
-        System.out.print("MY TOP ARTIS(spotify wrpped)");
+        System.out.println("MY TOP ARTIS(spotify wrpped)");
         // aray 1 dimensi 
         String[] nama =new String[5];
         nama[0] = "taylor swift";
