@@ -1,5 +1,5 @@
 package com.MODUL10NIH;
-public class aray1 {
+public class array1 {
     public static void main(String[] args) {
         System.out.println("MY TOP ARTIS(spotify wrpped)");
         // aray 1 dimensi 
