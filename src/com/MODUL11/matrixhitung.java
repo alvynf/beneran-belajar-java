@@ -9,6 +9,7 @@ public class matrixhitung {
         int baris = 2;
         int kolom = 3;
         int[][] z = new int[baris][kolom];
+        //ini nampilih matrixnyaaa
         System.out.println("ini adalah matrix x");
         for(int i = 0; i < baris; i++) {
             for(int j = 0; j < kolom; j++) {
@@ -23,5 +24,23 @@ public class matrixhitung {
             }
         System.out.println();
         }
+        //ini nampilin hitungnyaa
+        System.out.println("\nini hasil penjumlahan(x+y) = ");
+        for(int i = 0; i < baris; i++) {
+            for(int j = 0; j < kolom; j++) {
+                z[i][j] = x[i][j] + y[i][j];
+                System.out.print(z[i][j] +" ");
+            }
+        System.out.println();
+        }
+        System.out.println("\nini hasil pengurangan(x-y) = ");
+        for(int i = 0; i < baris; i++) {
+            for(int j = 0; j < kolom; j++) {
+                z[i][j] = x[i][j] - y[i][j];
+                System.out.print(z[i][j] +" ");
+            }
+        System.out.println();
+        }
+
     }
 }
