@@ -1,6 +1,7 @@
 package com.pertemuan8;
 
 import java.util.Scanner;
+
 public class studikasus1 {
     public static void main(String[] args) {
         Scanner masuk = new Scanner(System.in);
