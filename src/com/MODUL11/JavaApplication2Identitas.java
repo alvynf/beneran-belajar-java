@@ -7,13 +7,13 @@ public class JavaApplication2Identitas {
         Scanner input = new Scanner(System.in);
         int mhs, banyakTes = 3, nilai[][], ntt[], ntr[];
         float rata[], jumlah[], rtt, rtr;
-        String identitas[][]; // 1. TAMBAHAN: Array 2D untuk Nama, NIM, Jurusan
+        String identitas[][]; // nambah array 2D untuk Nama, NIM, Jurusan
 
         System.out.print("Masukkan Jumlah Mahasiswa : ");
         mhs = input.nextInt();
-        input.nextLine(); // 2. TAMBAHAN: Bersihkan sisa tombol Enter setelah nextInt()
+        input.nextLine(); // bersihkan sisa tombol Enter setelah nextInt()
 
-        identitas = new String[mhs][3]; // 3. TAMBAHAN: [mhs baris][3 kolom: Nama, NIM, Jurusan]
+        identitas = new String[mhs][3]; // [mhs baris][3 kolom: Nama, NIM, Jurusan]
         nilai = new int[mhs][banyakTes];
         jumlah = new float[mhs];
         rata = new float[mhs];
@@ -24,7 +24,7 @@ public class JavaApplication2Identitas {
         for (int h = 0; h < mhs; h++) { // Mahasiswa
             System.out.println("Mahasiswa " + (h + 1));
 
-            // 4. TAMBAHAN: Input identitas mahasiswa ke dalam array 2D
+            // Input identitas mahasiswa ke dalam array 2D
             System.out.print("Nama    : ");
             identitas[h][0] = input.nextLine();
             System.out.print("NIM     : ");
@@ -37,7 +37,8 @@ public class JavaApplication2Identitas {
                 nilai[h][i] = input.nextInt();
                 jumlah[h] = jumlah[h] + nilai[h][i];
             }
-            input.nextLine(); // 5. TAMBAHAN: Bersihkan sisa Enter sebelum lanjut input Nama mhs berikutnya
+            // Bersihkan sisa Enter sebelum lanjut input Nama mhs berikutnya
+            input.nextLine();
 
             rata[h] = jumlah[h] / banyakTes;
             System.out.println();
@@ -75,7 +76,7 @@ public class JavaApplication2Identitas {
         System.out.println("-------------------------------------------------------------------------");
         System.out.println();
 
-        // 6. PERUBAHAN: Header & isi tabel memakai printf agar kolom Nama, NIM, Jurusan lurus rapi
+        // Header & isi tabel memakai printf agar kolom Nama, NIM, Jurusan lurus rapi
         System.out.printf("%-18s %-14s %-16s %-8s %-8s %-8s %-10s%n",
                 "Nama", "NIM", "Jurusan", "Test 1", "Test 2", "Test 3", "Rata-rata");
 
