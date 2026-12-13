@@ -19,7 +19,8 @@ public class KombinasiBinerArray {
 
         // Menampilkan isi array 2 dimensi
         for (int i = 0; i < data.length; i++) {
-            System.out.println(data[i][0] + " | " + data[i][1] + " | " + data[i][2]);
+            System.out.println(data[i][0] + " | " + data[i][1]
+                    + " | " + data[i][2]);
         }
     }
 }
