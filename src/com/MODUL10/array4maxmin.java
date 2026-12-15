@@ -1,6 +1,7 @@
-package com.MODUL10NIH;
+package com.MODUL10;
 
 import java.util.Scanner;
+
 public class array4maxmin {
     public static void main(String[] args) {
         Scanner masuk = new Scanner(System.in);

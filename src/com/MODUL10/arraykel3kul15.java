@@ -1,6 +1,7 @@
-package com.MODUL10NIH;
+package com.MODUL10;
 
 import java.util.Scanner;
+
 public class arraykel3kul15 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
