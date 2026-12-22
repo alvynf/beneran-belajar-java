@@ -13,7 +13,6 @@ public class Latihan3 {
         }
     }
 
-    // Overloading? pake parameter tipe double (buat bilangan desimal)
     static String cekGanjilGenap(double angka) {
         if (angka % 1 != 0) {
             return "Bukan bilangan bulat (tidak termasuk ganjil/genap)";
